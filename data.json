@@ -1,0 +1,20 @@
+{
+    "symptoms_keywords": {
+        "depression": ["sad", "hopeless", "tired", "lonely"]
+    },
+    "quiz": [
+        "Have you felt down or depressed lately?",
+        "Have you lost interest in daily activities?",
+        "Do you feel tired or low energy often?"
+    ],
+    "followups": {
+        "0": "I see. When did you start feeling like this?",
+        "1": "How long have you lost interest in things you normally enjoy?",
+        "2": "Do you get enough sleep or rest?"
+    },
+    "tips": {
+        "Low": ["Go for walks", "Maintain social contact", "Practice mindfulness"],
+        "Medium": ["Talk to a counselor", "Maintain support network", "Self-care routines"],
+        "High": ["Consult psychiatrist immediately", "Seek support from family", "Therapy sessions"]
+    }
+}
